@@ -1,0 +1,1 @@
+{"private":true,"type":"module","name":"skyline-shift","scripts":{"build":"node bundle.mjs","test":"node test.mjs"},"dependencies":{"three":"0.170.0","esbuild":"0.25.10"}}
